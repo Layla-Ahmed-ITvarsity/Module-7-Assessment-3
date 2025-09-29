@@ -1,0 +1,182 @@
+/*===================== GENERAL =====================*/
+/* Whole body */
+body{
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    padding-top: 10px;
+}
+
+html{
+    height: 100%;
+    background: linear-gradient(to bottom, #fce4ec, #bbdefb);
+}
+
+svg {
+  filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.2));
+}
+
+/*==================== CONTAINER =====================*/
+/* UI Container */
+.container{
+    width: 100%;
+    z-index: 10;
+    position: relative;
+}
+
+/* All text */
+p{
+    color: white;
+    font-size: 10vw; /* Text 10% of vertical width */
+}
+
+/*==================== CLOCK DISPLAY ===================*/
+/* Clock paragraph */
+#clock{
+    width: 100%;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/*==================== PROGRESS BAR ====================*/
+/* Progress Bar Container */
+#progressBarContainer{
+    transform: rotate(180deg); /* Flips the bar */
+    z-index: 1;
+}
+
+/*=================== BUTTONS SECTION ===================*/
+/* Button container */
+.buttonSection{
+    width: 100%;
+    padding-top: 3rem;
+    z-index: 1;
+}
+
+/* Both buttons */
+.roundButton{
+    border-radius: 50%;
+    background-color: white;
+    border: 0;
+    width: 5rem;
+    height: 5rem;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255,182,193,0.6);
+}
+
+
+/* Each individual button */
+.button1{
+    float: left;
+    width: 49%;
+}
+
+.button2{
+    float: right;
+    width: 49%;
+}
+
+/*==================== SELECT BOXES ====================*/
+/* Selector */
+.selector{
+    background-color: white;
+    padding: .8rem 1.4rem .9rem .8rem;
+    width: 30%;
+    border-radius: .5rem;
+    border: none;
+    /* Following 3 lines remove button associated with dropdown lists */
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+    font-size: 1rem;
+    text-align: center;
+}
+
+
+/*==================== CHERRY BLOSSOMS ====================*/
+/* Background */
+.background{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+}
+
+/* Blossoms */
+.background span{
+    position: absolute;
+    top: -50px;
+    font-size: 20px;
+    opacity: 0.6;
+    animation: floatDown 12s linear infinite;
+}
+
+/* Defines the animation */
+@keyframes floatDown {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(800px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Variations in petals: Different speeds & sizes */
+.background span:nth-child(1) {
+  left: 10%;
+  font-size: 18px;
+  animation-duration: 14s;
+}
+.background span:nth-child(2) {
+  left: 30%;
+  font-size: 22px;
+  animation-duration: 16s;
+}
+.background span:nth-child(3) {
+  left: 60%;
+  font-size: 28px;
+  animation-duration: 12s;
+}
+.background span:nth-child(4) {
+  left: 80%;
+  font-size: 20px;
+  animation-duration: 18s;
+}
+.background span:nth-child(5) {
+  left: 40%;
+  font-size: 35px;
+  animation-duration: 25s;
+}
+.background span:nth-child(6) {
+  left: 90%;
+  font-size: 28px;
+  animation-duration: 20s;
+}
+.background span:nth-child(7) {
+  left: 5%;
+  font-size: 25px;
+  animation-duration: 20s;
+}
+.background span:nth-child(8) {
+  left: 80%;
+  font-size: 20px;
+  animation-duration: 30s;
+}
+
+.background span:nth-child(9) {
+  left: 15%;
+  font-size: 40px;
+  animation-duration: 15s;
+}
